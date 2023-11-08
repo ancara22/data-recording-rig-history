@@ -6,8 +6,8 @@ import time
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
-row_images = "../data/images/row_images"
-processed_images = "../data/images/processed_images"
+row_images = "./data/images/row_images"
+processed_images = "./data/images/processed_images"
 
 
 #Read the image, face detection, face bluring, dext recognition, text extraction
@@ -24,7 +24,7 @@ def processImage(imagePath):
 
         #Draw rectangle around the faces
         for (x, y, w, h) in face_data: 
-            cv2.rectangle(image, (x, y), (x + w, y + h), (0, 255, 0), 2) 
+            cv2.rectangle(image, (x, y), (x + w, y + h), (180, 180, 180), 2) 
             roi = image[y:y+h, x:x+w] 
         
             roi = cv2.GaussianBlur(roi, (23, 23), 30) 
@@ -43,7 +43,7 @@ def processImage(imagePath):
             rect = cv2.rectangle(image2, (x, y), (x + w, y + h), (0, 255, 0), 2)
             cropped = image2[y:y + h, x:x + w]
             
-            file = open("../data/images/image_text/image_text.txt", "a")
+            file = open("./data/images/image_text/image_text.txt", "a")
 
             # Apply OCR
             text = pytesseract.image_to_string(cropped)
@@ -92,7 +92,7 @@ if __name__ == "__main__":
 
     try:
         while True:
-            time.sleep(0)
+            time.sleep(1)
     except KeyboardInterrupt:
         observer.stop()
     observer.join()
