@@ -13,7 +13,7 @@ const settingsFilePath = "../config.ini";
 const WARNING_CODE_HEADSET_DISCOVERY_COMPLETE = 142;
 const WARNING_CODE_HEADSET_CONNECTED = 104;
 
-
+let streams = []
 /**
  * Class representing the EEG Headset controller using the Cortex API.
  */
@@ -518,8 +518,6 @@ export class Cortex {
 
         let iniFileContent = fs.readFileSync(settingsFilePath, 'utf-8');
         let settings = ini.parse(iniFileContent);
-
-        let streams = []
 
         settings.eeg.met ? streams.push('met'): '';
         settings.eeg.fac ? streams.push('fac'): '';

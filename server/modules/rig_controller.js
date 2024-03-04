@@ -5,7 +5,7 @@
 
 import { Client } from 'ssh2';
 import { FILE_PATHS, RIG_CONFIG, APP_CONFIG } from "./server_settings.js";
-import { runImageProcessor, runSessionFileUpdatingInterval } from './utility.js';
+import { runImageProcessor, runSessionFileUpdatingInterval, stopSessionFileUpdatingInterval } from './utility.js';
 import { Cortex } from "./cortex.js"
 
 
@@ -52,6 +52,7 @@ function rigControl(startRig) {
                 }
 
                 if(startRig == "stop") {
+                    stopSessionFileUpdatingInterval();
                     cortex.stopRecording();
                 }
             })

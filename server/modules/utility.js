@@ -12,6 +12,7 @@ import { FILE_PATHS, SERVER_CONFIG, APP_CONFIG } from "./server_settings.js";
 import { emptyAllFiles } from "./file_cleaners.js";
 import { setTimeout } from 'timers/promises';
 
+let sessionFileUpdatingIntervalId = null;
 
 /**
  * Creates and returns a middleware for handling file uploads and saving them to a specified folder.
@@ -364,9 +365,18 @@ function extractTimestamp(fromString) {
  * runSessionFileUpdatingInterval();
  */
 function runSessionFileUpdatingInterval() {
-    setInterval(() => insertDataToFinalFile(), 1 * 60 * 100);
+    sessionFileUpdatingIntervalId = setInterval(() => insertDataToFinalFile(), 1 * 60 * 100);
 }
 
+/**
+ * Stops the session file updating interval.
+ * 
+ * @function stopSessionFileUpdatingInterval
+ * @returns {void}
+ */
+function stopSessionFileUpdatingInterval() {
+    clearInterval(sessionFileUpdatingIntervalId);
+}
 
 /**
  * Update the session file when the time is more than the defined time in minutes.
@@ -450,7 +460,7 @@ function createNewSession(currentTime, userObject, callback) {
         });
 
         writeJSONFile(FILE_PATHS.USER_FILE_PATH, concatinatedOBJ);
-        //emptyAllFiles();
+        emptyAllFiles();
         callback();
     });
 }
@@ -704,6 +714,7 @@ export {
     runImageProcessor,
     saveData,
     runSessionFileUpdatingInterval,
+    stopSessionFileUpdatingInterval,
     insertDataToFinalFile,
     readJSONFile,
     extractTimestamp,
