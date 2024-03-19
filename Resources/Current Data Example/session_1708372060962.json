@@ -10,165 +10,587 @@
         }
     },
     "data": {
-        "gsr": [
-            {
+        "gsr": [{
                 "time": 1703097902,
-                "section": [
-                    {"1703097902": 506,"level": "High"},
-                    {"1703097904": 490,"level": "High"},
-                    {"1703097905": 510,"level": "High"},
-                    {"1703097907": 501,"level": "High"},
-                    {"1703097909": 509,"level": "High"},
-                    {"1703097912": 502,"level": "High"},
-                    {"1703097913": 500,"level": "High"},
-                    {"1703097915": 500,"level": "High"},
-                    {"1703097917": 499,"level": "High"},
-                    {"1703097919": 506,"level": "High"},
-                    {"1703097921": 492,"level": "High"},
-                    {"1703097923": 491,"level": "High"},
-                    {"1703097925": 502,"level": "High"},
-                    {"1703097927": 488,"level": "High"},
-                    {"1703097930": 493,"level": "High"},
-                    {"1703097932": 496,"level": "High"},
-                    {"1703097934": 496,"level": "High"},
-                    {"1703097936": 486,"level": "High"},
-                    {"1703097938": 488,"level": "High"},
-                    {"1703097940": 496,"level": "High"},
-                    {"1703097941": 498,"level": "High"},
-                    {"1703097943": 493,"level": "High"},
-                    {"1703097946": 488,"level": "High"},
-                    {"1703097948": 487,"level": "High"},
-                    {"1703097950": 477,"level": "High"},
-                    {"1703097952": 477,"level": "High"},
-                    {"1703097954": 486,"level": "High"},
-                    {"1703097956": 492,"level": "High"},
-                    {"1703097958": 486,"level": "High"},
-                    {"1703097959": 490,"level": "High"},
-                    {"1703097961": 479,"level": "High"},
-                    {"1703097964": 484,"level": "High"},
-                    {"1703097967": 478,"level": "High"},
-                    {"1703097968": 475,"level": "High"},
-                    {"1703097970": 481,"level": "High"},
-                    {"1703097972": 482,"level": "High"},
-                    {"1703097974": 480,"level": "High"},
-                    {"1703097976": 476,"level": "High"},
-                    {"1703097977": 479,"level": "High"},
-                    {"1703097979": 479,"level": "High"},
-                    {"1703097981": 467,"level": "High"},
-                    {"1703097982": 468,"level": "High"},
-                    {"1703097985": 468,"level": "High"},
-                    {"1703097986": 471,"level": "High"},
-                    {"1703097988": 470,"level": "High"},
-                    {"1703097990": 476,"level": "High"},
-                    {"1703097992": 465,"level": "High"},
-                    {"1703097994": 475,"level": "High"},
-                    {"1703097996": 470,"level": "High"},
-                    {"1703097997": 475,"level": "High"},
-                    {"1703097999": 464,"level": "High"},
-                    {"1703098001": 463,"level": "High"},
-                    {"1703098003": 466,"level": "High"},
-                    {"1703098004": 465,"level": "High"},
-                    {"1703098006": 469,"level": "High"},
-                    {"1703098008": 460,"level": "High"},
-                    {"1703098009": 466,"level": "High"},
-                    {"1703098011": 465,"level": "High"},
-                    {"1703098013": 464,"level": "High"},
-                    {"1703098015": 463,"level": "High"},
-                    {"1703098016": 455,"level": "High"},
-                    {"1703098018": 458,"level": "High"},
-                    {"1703098020": 465,"level": "High"},
-                    {"1703098022": 466,"level": "High"},
-                    {"1703098024": 467,"level": "High"},
-                    {"1703098026": 454,"level": "High"},
-                    {"1703098028": 452,"level": "High"},
-                    {"1703098032": 452,"level": "High"}
+                "section": [{
+                        "1703097902": 506,
+                        "level": "High"
+                    },
+                    {
+                        "1703097904": 490,
+                        "level": "High"
+                    },
+                    {
+                        "1703097905": 510,
+                        "level": "High"
+                    },
+                    {
+                        "1703097907": 501,
+                        "level": "High"
+                    },
+                    {
+                        "1703097909": 509,
+                        "level": "High"
+                    },
+                    {
+                        "1703097912": 502,
+                        "level": "High"
+                    },
+                    {
+                        "1703097913": 500,
+                        "level": "High"
+                    },
+                    {
+                        "1703097915": 500,
+                        "level": "High"
+                    },
+                    {
+                        "1703097917": 499,
+                        "level": "High"
+                    },
+                    {
+                        "1703097919": 506,
+                        "level": "High"
+                    },
+                    {
+                        "1703097921": 492,
+                        "level": "High"
+                    },
+                    {
+                        "1703097923": 491,
+                        "level": "High"
+                    },
+                    {
+                        "1703097925": 502,
+                        "level": "High"
+                    },
+                    {
+                        "1703097927": 488,
+                        "level": "High"
+                    },
+                    {
+                        "1703097930": 493,
+                        "level": "High"
+                    },
+                    {
+                        "1703097932": 496,
+                        "level": "High"
+                    },
+                    {
+                        "1703097934": 496,
+                        "level": "High"
+                    },
+                    {
+                        "1703097936": 486,
+                        "level": "High"
+                    },
+                    {
+                        "1703097938": 488,
+                        "level": "High"
+                    },
+                    {
+                        "1703097940": 496,
+                        "level": "High"
+                    },
+                    {
+                        "1703097941": 498,
+                        "level": "High"
+                    },
+                    {
+                        "1703097943": 493,
+                        "level": "High"
+                    },
+                    {
+                        "1703097946": 488,
+                        "level": "High"
+                    },
+                    {
+                        "1703097948": 487,
+                        "level": "High"
+                    },
+                    {
+                        "1703097950": 477,
+                        "level": "High"
+                    },
+                    {
+                        "1703097952": 477,
+                        "level": "High"
+                    },
+                    {
+                        "1703097954": 486,
+                        "level": "High"
+                    },
+                    {
+                        "1703097956": 492,
+                        "level": "High"
+                    },
+                    {
+                        "1703097958": 486,
+                        "level": "High"
+                    },
+                    {
+                        "1703097959": 490,
+                        "level": "High"
+                    },
+                    {
+                        "1703097961": 479,
+                        "level": "High"
+                    },
+                    {
+                        "1703097964": 484,
+                        "level": "High"
+                    },
+                    {
+                        "1703097967": 478,
+                        "level": "High"
+                    },
+                    {
+                        "1703097968": 475,
+                        "level": "High"
+                    },
+                    {
+                        "1703097970": 481,
+                        "level": "High"
+                    },
+                    {
+                        "1703097972": 482,
+                        "level": "High"
+                    },
+                    {
+                        "1703097974": 480,
+                        "level": "High"
+                    },
+                    {
+                        "1703097976": 476,
+                        "level": "High"
+                    },
+                    {
+                        "1703097977": 479,
+                        "level": "High"
+                    },
+                    {
+                        "1703097979": 479,
+                        "level": "High"
+                    },
+                    {
+                        "1703097981": 467,
+                        "level": "High"
+                    },
+                    {
+                        "1703097982": 468,
+                        "level": "High"
+                    },
+                    {
+                        "1703097985": 468,
+                        "level": "High"
+                    },
+                    {
+                        "1703097986": 471,
+                        "level": "High"
+                    },
+                    {
+                        "1703097988": 470,
+                        "level": "High"
+                    },
+                    {
+                        "1703097990": 476,
+                        "level": "High"
+                    },
+                    {
+                        "1703097992": 465,
+                        "level": "High"
+                    },
+                    {
+                        "1703097994": 475,
+                        "level": "High"
+                    },
+                    {
+                        "1703097996": 470,
+                        "level": "High"
+                    },
+                    {
+                        "1703097997": 475,
+                        "level": "High"
+                    },
+                    {
+                        "1703097999": 464,
+                        "level": "High"
+                    },
+                    {
+                        "1703098001": 463,
+                        "level": "High"
+                    },
+                    {
+                        "1703098003": 466,
+                        "level": "High"
+                    },
+                    {
+                        "1703098004": 465,
+                        "level": "High"
+                    },
+                    {
+                        "1703098006": 469,
+                        "level": "High"
+                    },
+                    {
+                        "1703098008": 460,
+                        "level": "High"
+                    },
+                    {
+                        "1703098009": 466,
+                        "level": "High"
+                    },
+                    {
+                        "1703098011": 465,
+                        "level": "High"
+                    },
+                    {
+                        "1703098013": 464,
+                        "level": "High"
+                    },
+                    {
+                        "1703098015": 463,
+                        "level": "High"
+                    },
+                    {
+                        "1703098016": 455,
+                        "level": "High"
+                    },
+                    {
+                        "1703098018": 458,
+                        "level": "High"
+                    },
+                    {
+                        "1703098020": 465,
+                        "level": "High"
+                    },
+                    {
+                        "1703098022": 466,
+                        "level": "High"
+                    },
+                    {
+                        "1703098024": 467,
+                        "level": "High"
+                    },
+                    {
+                        "1703098026": 454,
+                        "level": "High"
+                    },
+                    {
+                        "1703098028": 452,
+                        "level": "High"
+                    },
+                    {
+                        "1703098032": 452,
+                        "level": "High"
+                    }
                 ],
                 "sentiment": "High Stress State"
             },
             {
                 "time": 1703098083,
-                "section": [
-                    {"1703098083": 440,"level": "High"},
-                    {"1703098086": 436,"level": "High"},
-                    {"1703098090": 449,"level": "High"},
-                    {"1703098092": 443,"level": "High"},
-                    {"1703098095": 444,"level": "High"},
-                    {"1703098097": 442,"level": "High"},
-                    {"1703098100": 433,"level": "High"},
-                    {"1703098102": 442,"level": "High"},
-                    {"1703098105": 433,"level": "High"},
-                    {"1703098109": 426,"level": "High"},
-                    {"1703098111": 436,"level": "High"},
-                    {"1703098113": 440,"level": "High"},
-                    {"1703098115": 429,"level": "High"},
-                    {"1703098117": 440,"level": "High"},
-                    {"1703098119": 436,"level": "High"},
-                    {"1703098120": 430,"level": "High"},
-                    {"1703098122": 441,"level": "High"},
-                    {"1703098123": 431,"level": "High"},
-                    {"1703098125": 436,"level": "High"},
-                    {"1703098127": 437,"level": "High"},
-                    {"1703098129": 425,"level": "High"},
-                    {"1703098131": 435,"level": "High"},
-                    {"1703098133": 434,"level": "High"},
-                    {"1703098134": 431,"level": "High"},
-                    {"1703098136": 436,"level": "High"},
-                    {"1703098138": 423,"level": "High"},
-                    {"1703098141": 433,"level": "High"},
-                    {"1703098143": 426,"level": "High"},
-                    {"1703098145": 430,"level": "High"},
-                    {"1703098149": 435,"level": "High"},
-                    {"1703098151": 435,"level": "High"},
-                    {"1703098153": 426,"level": "High"},
-                    {"1703098155": 427,"level": "High"},
-                    {"1703098157": 435,"level": "High"},
-                    {"1703098159": 436,"level": "High"},
-                    {"1703098161": 438,"level": "High"},
-                    {"1703098163": 425,"level": "High"},
-                    {"1703098165": 437,"level": "High"},
-                    {"1703098166": 426,"level": "High"},
-                    {"1703098169": 426,"level": "High"},
-                    {"1703098171": 430,"level": "High"},
-                    {"1703098173": 430,"level": "High"},
-                    {"1703098175": 440,"level": "High"},
-                    {"1703098177": 428,"level": "High"},
-                    {"1703098180": 441,"level": "High"},
-                    {"1703098183": 429,"level": "High"},
-                    {"1703098185": 441,"level": "High"},
-                    {"1703098187": 433,"level": "High"},
-                    {"1703098189": 436,"level": "High"},
-                    {"1703098191": 441,"level": "High"},
-                    {"1703098193": 445,"level": "High"},
-                    {"1703098196": 430,"level": "High"},
-                    {"1703098198": 425,"level": "High"},
-                    {"1703098200": 437,"level": "High"},
-                    {"1703098202": 440,"level": "High"},
-                    {"1703098204": 429,"level": "High"},
-                    {"1703098208": 414,"level": "High"},
-                    {"1703098210": 321,"level": "High"},
-                    {"1703098214": 323,"level": "High"},
-                    {"1703098216": 311,"level": "High"},
-                    {"1703098218": 219,"level": "High"},
-                    {"1703098221": 214,"level": "High"},
-                    {"1703098224": 213,"level": "High"},
-                    {"1703098229": 214,"level": "High"},
-                    {"1703098231": 228,"level": "High"},
-                    {"1703098235": 225,"level": "High"},
-                    {"1703098237": 227,"level": "High"},
-                    {"1703098239": 226,"level": "High"},
-                    {"1703098246": 216,"level": "High"},
-                    {"1703098250": 323,"level": "High"},
-                    {"1703098253": 328,"level": "High"},
-                    {"1703098256": 320,"level": "High"},
-                    {"1703098259": 321,"level": "High"},
-                    {"1703098263": 329,"level": "High"}
+                "section": [{
+                        "1703098083": 440,
+                        "level": "High"
+                    },
+                    {
+                        "1703098086": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098090": 449,
+                        "level": "High"
+                    },
+                    {
+                        "1703098092": 443,
+                        "level": "High"
+                    },
+                    {
+                        "1703098095": 444,
+                        "level": "High"
+                    },
+                    {
+                        "1703098097": 442,
+                        "level": "High"
+                    },
+                    {
+                        "1703098100": 433,
+                        "level": "High"
+                    },
+                    {
+                        "1703098102": 442,
+                        "level": "High"
+                    },
+                    {
+                        "1703098105": 433,
+                        "level": "High"
+                    },
+                    {
+                        "1703098109": 426,
+                        "level": "High"
+                    },
+                    {
+                        "1703098111": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098113": 440,
+                        "level": "High"
+                    },
+                    {
+                        "1703098115": 429,
+                        "level": "High"
+                    },
+                    {
+                        "1703098117": 440,
+                        "level": "High"
+                    },
+                    {
+                        "1703098119": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098120": 430,
+                        "level": "High"
+                    },
+                    {
+                        "1703098122": 441,
+                        "level": "High"
+                    },
+                    {
+                        "1703098123": 431,
+                        "level": "High"
+                    },
+                    {
+                        "1703098125": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098127": 437,
+                        "level": "High"
+                    },
+                    {
+                        "1703098129": 425,
+                        "level": "High"
+                    },
+                    {
+                        "1703098131": 435,
+                        "level": "High"
+                    },
+                    {
+                        "1703098133": 434,
+                        "level": "High"
+                    },
+                    {
+                        "1703098134": 431,
+                        "level": "High"
+                    },
+                    {
+                        "1703098136": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098138": 423,
+                        "level": "High"
+                    },
+                    {
+                        "1703098141": 433,
+                        "level": "High"
+                    },
+                    {
+                        "1703098143": 426,
+                        "level": "High"
+                    },
+                    {
+                        "1703098145": 430,
+                        "level": "High"
+                    },
+                    {
+                        "1703098149": 435,
+                        "level": "High"
+                    },
+                    {
+                        "1703098151": 435,
+                        "level": "High"
+                    },
+                    {
+                        "1703098153": 426,
+                        "level": "High"
+                    },
+                    {
+                        "1703098155": 427,
+                        "level": "High"
+                    },
+                    {
+                        "1703098157": 435,
+                        "level": "High"
+                    },
+                    {
+                        "1703098159": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098161": 438,
+                        "level": "High"
+                    },
+                    {
+                        "1703098163": 425,
+                        "level": "High"
+                    },
+                    {
+                        "1703098165": 437,
+                        "level": "High"
+                    },
+                    {
+                        "1703098166": 426,
+                        "level": "High"
+                    },
+                    {
+                        "1703098169": 426,
+                        "level": "High"
+                    },
+                    {
+                        "1703098171": 430,
+                        "level": "High"
+                    },
+                    {
+                        "1703098173": 430,
+                        "level": "High"
+                    },
+                    {
+                        "1703098175": 440,
+                        "level": "High"
+                    },
+                    {
+                        "1703098177": 428,
+                        "level": "High"
+                    },
+                    {
+                        "1703098180": 441,
+                        "level": "High"
+                    },
+                    {
+                        "1703098183": 429,
+                        "level": "High"
+                    },
+                    {
+                        "1703098185": 441,
+                        "level": "High"
+                    },
+                    {
+                        "1703098187": 433,
+                        "level": "High"
+                    },
+                    {
+                        "1703098189": 436,
+                        "level": "High"
+                    },
+                    {
+                        "1703098191": 441,
+                        "level": "High"
+                    },
+                    {
+                        "1703098193": 445,
+                        "level": "High"
+                    },
+                    {
+                        "1703098196": 430,
+                        "level": "High"
+                    },
+                    {
+                        "1703098198": 425,
+                        "level": "High"
+                    },
+                    {
+                        "1703098200": 437,
+                        "level": "High"
+                    },
+                    {
+                        "1703098202": 440,
+                        "level": "High"
+                    },
+                    {
+                        "1703098204": 429,
+                        "level": "High"
+                    },
+                    {
+                        "1703098208": 414,
+                        "level": "High"
+                    },
+                    {
+                        "1703098210": 321,
+                        "level": "High"
+                    },
+                    {
+                        "1703098214": 323,
+                        "level": "High"
+                    },
+                    {
+                        "1703098216": 311,
+                        "level": "High"
+                    },
+                    {
+                        "1703098218": 219,
+                        "level": "High"
+                    },
+                    {
+                        "1703098221": 214,
+                        "level": "High"
+                    },
+                    {
+                        "1703098224": 213,
+                        "level": "High"
+                    },
+                    {
+                        "1703098229": 214,
+                        "level": "High"
+                    },
+                    {
+                        "1703098231": 228,
+                        "level": "High"
+                    },
+                    {
+                        "1703098235": 225,
+                        "level": "High"
+                    },
+                    {
+                        "1703098237": 227,
+                        "level": "High"
+                    },
+                    {
+                        "1703098239": 226,
+                        "level": "High"
+                    },
+                    {
+                        "1703098246": 216,
+                        "level": "High"
+                    },
+                    {
+                        "1703098250": 323,
+                        "level": "High"
+                    },
+                    {
+                        "1703098253": 328,
+                        "level": "High"
+                    },
+                    {
+                        "1703098256": 320,
+                        "level": "High"
+                    },
+                    {
+                        "1703098259": 321,
+                        "level": "High"
+                    },
+                    {
+                        "1703098263": 329,
+                        "level": "High"
+                    }
                 ],
                 "sentiment": "Stress State"
             }
         ],
         "eeg": {
-            "expression": [
-                {
+            "expression": [{
                     "time": 1708372565.5971,
                     "eyeAction": "neutral",
                     "upperFace": {
@@ -32689,8 +33111,7 @@
                     }
                 }
             ],
-            "cognition": [
-                {
+            "cognition": [{
                     "time": 1708372612.2901,
                     "engagement": 0.524136,
                     "excitement": 0.583672,
@@ -32741,8 +33162,7 @@
                     "focus": 0.470601
                 }
             ],
-            "frequencyAnalysis": [
-                {
+            "frequencyAnalysis": [{
                     "time": 1708372565.6904,
                     "bandPower": {
                         "AF3/theta": 7.447,
@@ -83593,8 +84013,7 @@
                     }
                 }
             ],
-            "rawEEG": [
-                {
+            "rawEEG": [{
                     "time": 1708372565.5028,
                     "AF3": 4330.385,
                     "F7": 4317.308,
@@ -267774,16 +268193,13 @@
                 }
             ]
         },
-        "audio": [
-            {
+        "audio": [{
                 "time": 1708372423,
                 "file": "audio_1708372423.wav",
-                "text": [
-                    {
-                        "speaker": "Denis",
-                        "text": "Yeah, very so fine online. And you can see that headset is sending a lot of data. So, based on our f expression, uh, based on our performance metrics, performance metrics are something like, uh, attention interest, um, stress level of relaxation level and, uh, so on and so on. So they are coming a little bit, uh, more. Ok. Are you to, to stop €5 Zan?"
-                    }
-                ],
+                "text": [{
+                    "speaker": "Denis",
+                    "text": "Yeah, very so fine online. And you can see that headset is sending a lot of data. So, based on our f expression, uh, based on our performance metrics, performance metrics are something like, uh, attention interest, um, stress level of relaxation level and, uh, so on and so on. So they are coming a little bit, uh, more. Ok. Are you to, to stop €5 Zan?"
+                }],
                 "sentiment": {
                     "Sentiment": "POSITIVE",
                     "SentimentScore": {
@@ -267797,12 +268213,10 @@
             {
                 "time": 1708372488,
                 "file": "audio_1708372488.wav",
-                "text": [
-                    {
-                        "speaker": "spk_1",
-                        "text": "Idea of alas is the most easy of you want another. So, yeah. Was it? Hello, I'm Denis. And today I'll demonstrate the 0.3497 from the control. So I'll demonstrate how I'm getting data from the A G headset, how I'm analyzing the, the text, just rndeg data and, uh, how I'm storing the, all of them in the final uh format. So I'll show now so you can see on the screen, but I'm uh, ordering now. The headset. It's not what I said."
-                    }
-                ],
+                "text": [{
+                    "speaker": "spk_1",
+                    "text": "Idea of alas is the most easy of you want another. So, yeah. Was it? Hello, I'm Denis. And today I'll demonstrate the 0.3497 from the control. So I'll demonstrate how I'm getting data from the A G headset, how I'm analyzing the, the text, just rndeg data and, uh, how I'm storing the, all of them in the final uh format. So I'll show now so you can see on the screen, but I'm uh, ordering now. The headset. It's not what I said."
+                }],
                 "sentiment": {
                     "Sentiment": "NEUTRAL",
                     "SentimentScore": {
@@ -267814,15 +268228,12 @@
                 }
             }
         ],
-        "des": [
-            {
-                "time": 1703098042,
-                "file": "audio_1703098042.wav",
-                "text": "I'm feeling very good"
-            }
-        ],
-        "overallSentiment": [
-            {
+        "des": [{
+            "time": 1703098042,
+            "file": "audio_1703098042.wav",
+            "text": "I'm feeling very good"
+        }],
+        "overallSentiment": [{
                 "time": 1708372423,
                 "file": "audio_1708372423.wav",
                 "sentiment": {
@@ -267849,8 +268260,7 @@
                 }
             }
         ],
-        "image": [
-            {
+        "image": [{
                 "time": 1708371570,
                 "file": "1708371570-stream.jpg",
                 "text": "eReoe\r"
